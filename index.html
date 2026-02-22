@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Standvrd Tech Animation</title>
+<style>
+  body {
+    background-color: #050508; /* Dark space background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  .logo-container {
+    position: relative;
+    width: 600px;
+    max-width: 90%;
+    /* Futuristic floating effect */
+    animation: float 6s ease-in-out infinite; 
+  }
+
+  .logo-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    /* Pulsing energy glow */
+    animation: pulseGlow 4s infinite alternate; 
+  }
+
+  /* Keyframes for the floating motion */
+  @keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+  }
+
+  /* Keyframes for the futuristic glowing edge */
+  @keyframes pulseGlow {
+    0% { box-shadow: 0 0 20px rgba(85, 170, 255, 0.2), 0 0 40px rgba(85, 170, 255, 0.1); filter: brightness(1); }
+    100% { box-shadow: 0 0 40px rgba(85, 170, 255, 0.6), 0 0 80px rgba(85, 170, 255, 0.3); filter: brightness(1.15); }
+  }
+</style>
+</head>
+<body>
+
+<div class="logo-container">
+  <!-- Replace with the actual path to your image -->
+  <img src="logo.png" alt="Standvrd Tech Logo">
+</div>
+
+</body>
+</html>
